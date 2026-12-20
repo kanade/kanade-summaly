@@ -6,7 +6,7 @@ import { pickHttpsUrl } from '@/utils/scaled-iframe-embed.js';
 export const name = 'amazon';
 
 const AMAZON_HOST = /^(?:www\.)?amazon\.(?:com|co\.jp|ca|com\.br|com\.mx|co\.uk|de|fr|it|es|nl|cn|in|com\.au|au)$/;
-const AMAZON_SHORT_HOST = /^(?:amzn\.asia|amzn\.to|a\.co)$/;
+const AMAZON_SHORT_HOST = /^(?:amzn\.asia|amzn\.to|a\.co|link\.amazon)$/;
 const DP_ASIN_RE = /\/dp\/([A-Z0-9]{10})(?:\/|$)/i;
 const GP_ASIN_RE = /\/gp\/product\/([A-Z0-9]{10})(?:\/|$)/i;
 
